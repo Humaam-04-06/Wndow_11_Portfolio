@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Humaam Ahmed - Portfolio 11</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Modern Container -->
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <span class="brand-icon">💼</span>
+                    <span class="brand-text">Syed Humaam Ahmed</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#" class="nav-link active" data-section="home">
+                        <span class="link-icon">🏠</span>
+                        <span class="link-text">Home</span>
+                    </a>
+                    <a href="#" class="nav-link" data-section="about">
+                        <span class="link-icon">👤</span>
+                        <span class="link-text">About</span>
+                    </a>
+                    <a href="#" class="nav-link" data-section="skills">
+                        <span class="link-icon">⚡</span>
+                        <span class="link-text">Skills</span>
+                    </a>
+                    <a href="#" class="nav-link" data-section="projects">
+                        <span class="link-icon">📁</span>
+                        <span class="link-text">Projects</span>
+                    </a>
+                    <a href="#" class="nav-link" data-section="contact">
+                        <span class="link-icon">📧</span>
+                        <span class="link-text">Contact</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content">
+            <!-- Home Section -->
+            <section class="section active" id="home">
+                <div class="hero-section">
+                    <div class="hero-text">
+                        <div class="hero-badge">
+                            <span class="badge-dot"></span>
+                            Available for Work
+                        </div>
+                        <h1 class="hero-heading">
+                            Hi, I'm <span class="highlight">Syed Humaam Ahmed</span>
+                        </h1>
+                        <p class="hero-subheading">Full Stack Web Developer</p>
+                        <p class="hero-description">
+                            I create beautiful, functional, and user-friendly web applications
+                            using modern technologies and best practices.
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn btn-primary" onclick="showSection('projects')">
+                                <span>View My Work</span>
+                                <span class="btn-icon">→</span>
+                            </button>
+                            <button class="btn btn-outline" onclick="showSection('contact')">
+                                <span>Contact Me</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-cards">
+                        <div class="float-card card-1">
+                            <div class="card-icon">💻</div>
+                            <div class="card-title">10+ Technologies</div>
+                        </div>
+                        <div class="float-card card-2">
+                            <div class="card-icon">🚀</div>
+                            <div class="card-title">4+ Projects</div>
+                        </div>
+                        <div class="float-card card-3">
+                            <div class="card-icon">⚡</div>
+                            <div class="card-title">Fast & Efficient</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="section" id="about">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Get to know me better</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-main">
+                        <div class="about-card">
+                            <h3>Hello! 👋</h3>
+                            <p>
+                                I'm <strong>Syed Humaam Ahmed</strong>, a passionate full-stack web developer
+                                dedicated to crafting exceptional digital experiences. With expertise spanning
+                                both frontend and backend technologies, I bring ideas to life through clean code
+                                and thoughtful design.
+                            </p>
+                            <p>
+                                My approach combines technical proficiency with creative problem-solving,
+                                ensuring that every project I work on is not only functional but also
+                                delightful to use.
+                            </p>
+                        </div>
+
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-number">10+</div>
+                                <div class="stat-label">Technologies Mastered</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">4+</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="principles-grid">
+                        <div class="principle-card">
+                            <div class="principle-icon">🎯</div>
+                            <h4>Detail-Oriented</h4>
+                            <p>Meticulous attention to every aspect of development</p>
+                        </div>
+                        <div class="principle-card">
+                            <div class="principle-icon">🚀</div>
+                            <h4>Performance First</h4>
+                            <p>Building fast, optimized applications</p>
+                        </div>
+                        <div class="principle-card">
+                            <div class="principle-icon">💡</div>
+                            <h4>Creative Solutions</h4>
+                            <p>Innovative approaches to complex problems</p>
+                        </div>
+                        <div class="principle-card">
+                            <div class="principle-icon">🤝</div>
+                            <h4>Collaborative</h4>
+                            <p>Working effectively in team environments</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="section" id="skills">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">Technologies I work with</p>
+                </div>
+
+                <div class="skills-layout">
+                    <div class="skill-group">
+                        <h3 class="group-heading">Frontend Development</h3>
+                        <div class="skill-list">
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">HTML & CSS</span>
+                                    <span class="skill-value">95%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">JavaScript</span>
+                                    <span class="skill-value">90%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">Bootstrap</span>
+                                    <span class="skill-value">85%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">jQuery</span>
+                                    <span class="skill-value">85%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="group-heading">Backend Development</h3>
+                        <div class="skill-list">
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">PHP</span>
+                                    <span class="skill-value">88%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">MySQL</span>
+                                    <span class="skill-value">85%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-box">
+                                <div class="skill-header">
+                                    <span class="skill-title">Laravel</span>
+                                    <span class="skill-value">80%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group full-width">
+                        <h3 class="group-heading">Tools & Technologies</h3>
+                        <div class="tech-pills">
+                            <span class="pill">Git & GitHub</span>
+                            <span class="pill">MS Office</span>
+                            <span class="pill">CMS</span>
+                            <span class="pill">SEO</span>
+                            <span class="pill">XML & JSON</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="section" id="projects">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Some of my recent work</p>
+                </div>
+
+                <div class="projects-layout">
+                    <div class="project-item">
+                        <div class="project-header">
+                            <div class="project-emoji">📰</div>
+                            <h3 class="project-name">PressFlow News Website</h3>
+                        </div>
+                        <p class="project-text">
+                            Modern multi-page news website with dynamic content loading, category management,
+                            and responsive design. Built with PHP, MySQL, and JavaScript.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-item">PHP</span>
+                            <span class="stack-item">MySQL</span>
+                            <span class="stack-item">JavaScript</span>
+                            <span class="stack-item">CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-header">
+                            <div class="project-emoji">🐾</div>
+                            <h3 class="project-name">PetCare Website</h3>
+                        </div>
+                        <p class="project-text">
+                            Elegant dark-themed pet care website featuring glassmorphism design and
+                            interactive Spline 3D models for enhanced user engagement.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-item">HTML</span>
+                            <span class="stack-item">CSS</span>
+                            <span class="stack-item">JavaScript</span>
+                            <span class="stack-item">Spline 3D</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-header">
+                            <div class="project-emoji">🎓</div>
+                            <h3 class="project-name">College Event Management</h3>
+                        </div>
+                        <p class="project-text">
+                            Comprehensive event management system with calendar, booking features,
+                            and feedback system designed for educational institutions.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-item">HTML</span>
+                            <span class="stack-item">JavaScript</span>
+                            <span class="stack-item">JSON</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-header">
+                            <div class="project-emoji">💻</div>
+                            <h3 class="project-name">KairoOS Portfolio</h3>
+                        </div>
+                        <p class="project-text">
+                            Interactive browser-based OS portfolio with evolving UI themes and mini-games.
+                            A unique showcase of advanced frontend development skills.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-item">HTML</span>
+                            <span class="stack-item">CSS</span>
+                            <span class="stack-item">jQuery</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="section" id="contact">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-subtitle">I'd love to hear from you</p>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-main">
+                        <div class="contact-intro">
+                            <h3>Ready to start a project?</h3>
+                            <p>
+                                I'm always open to discussing new projects, creative ideas, or opportunities
+                                to be part of your vision. Let's create something amazing together!
+                            </p>
+                        </div>
+
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">👤</div>
+                                <div class="detail-content">
+                                    <div class="detail-label">Name</div>
+                                    <div class="detail-value">Syed Humaam Ahmed</div>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon">📧</div>
+                                <div class="detail-content">
+                                    <div class="detail-label">Email</div>
+                                    <div class="detail-value">
+                                        <a href="mailto:humaamahmed40@gmail.com">humaamahmed40@gmail.com</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon">💼</div>
+                                <div class="detail-content">
+                                    <div class="detail-label">GitHub</div>
+                                    <div class="detail-value">
+                                        <a href="https://github.com/humaamahmed"
+                                            target="_blank">github.com/humaamahmed</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-large"
+                            onclick="window.location.href='mailto:humaamahmed40@gmail.com'">
+                            <span>Send Me an Email</span>
+                            <span class="btn-icon">✉️</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-features">
+                        <div class="feature-box">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-text">Quick Response</div>
+                        </div>
+                        <div class="feature-box">
+                            <div class="feature-icon">🤝</div>
+                            <div class="feature-text">Professional Service</div>
+                        </div>
+                        <div class="feature-box">
+                            <div class="feature-icon">💡</div>
+                            <div class="feature-text">Creative Solutions</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <span class="footer-icon">🖥️</span>
+                    <span>KairoOS 11</span>
+                </div>
+                <div class="footer-copy">
+                    &copy; 2026 Syed Humaam Ahmed. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
